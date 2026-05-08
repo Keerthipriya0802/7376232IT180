@@ -1,0 +1,14 @@
+{
+  "name": "campus-notification-microservice",
+  "private": true,
+  "workspaces": [
+    "logging_middleware",
+    "notification_app_fe"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace notification_app_fe",
+    "build": "npm run build --workspace notification_app_fe",
+    "start": "npm run start --workspace notification_app_fe",
+    "lint": "npm run lint --workspace notification_app_fe"
+  }
+}
